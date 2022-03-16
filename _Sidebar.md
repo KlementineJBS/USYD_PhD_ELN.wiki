@@ -1,5 +1,6 @@
-# Organic Synthesis 
+# Cyclam-based target compounds
 
-## Cyclam-based target compounds
+Bis-adamantane cyclam 
 
-# Social Network Analysis
+Bis-ferrocene cyclam 
+

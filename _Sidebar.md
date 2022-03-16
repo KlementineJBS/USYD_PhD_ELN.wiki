@@ -1,6 +1,6 @@
 # Cyclam-based target compounds
 
-Bis-adamantane cyclam 
+[[Bis-adamantane cyclam]]
 
-Bis-ferrocene cyclam 
+[[Bis-ferrocene cyclam]]
 

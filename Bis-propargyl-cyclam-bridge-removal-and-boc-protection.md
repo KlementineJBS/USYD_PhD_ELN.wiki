@@ -10,4 +10,4 @@ permanganate
 
 ## Attempts 
 
-[KBS10-2](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/3)
+[KBS10-3](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/3)

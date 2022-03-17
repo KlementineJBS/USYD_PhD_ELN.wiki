@@ -1,1 +1,1 @@
-See previous work here: https://github.com/KlementineJBS/ELN_USYD_Honours/wiki/Azidoadamantane-synthesis
+See previous work [here](https://github.com/KlementineJBS/ELN_USYD_Honours/wiki/Azidoadamantane-synthesis).

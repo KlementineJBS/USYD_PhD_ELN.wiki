@@ -11,3 +11,5 @@
 [[Methyl esterification of ferrocenecarboxylic acid]]
 
 [[Reduction to ferrocenylmethanol]]
+
+[[Azidation of ferrocenylmethanol]]

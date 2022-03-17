@@ -1,1 +1,15 @@
-See previous work [here](https://github.com/KlementineJBS/ELN_USYD_Honours/wiki/Azidoadamantane-synthesis).
+## Method 
+
+**TLC Conditions**
+
+10:90 EtOAc:hexane 
+
+Goofy's or vanillin 
+
+## Characterisation 
+
+## Attempts 
+
+[KBS11-2](https://github.com/KlementineJBS/ELN_USYD_Honours/issues/5) (Honours)
+
+[KBS11-3](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/3)

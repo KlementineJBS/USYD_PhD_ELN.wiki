@@ -31,4 +31,4 @@ _Peaks at 4.11 (), 4.17 (t, 2H), 4.26 (d, 2H)_
 
 ### PhD
 
-https://github.com/KlementineJBS/USYD_PhD_ELN/issues/6
+[KBS15-4](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/6)

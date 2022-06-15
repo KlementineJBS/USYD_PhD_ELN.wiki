@@ -29,16 +29,16 @@ ESI LRMS _m/z_: 244.03 [M+H], 267.03 [M+Na]
 ## Attempts 
 
 ### Honours 
-[KBS14-1](https://github.com/KlementineJBS/ELN_USYD_Honours/issues/3)
+[KBS14-1](https://github.com/KlementineJBS/ELN_USYD_Honours/issues/3) - reaction left incomplete
 
-[KBS14-2](https://github.com/KlementineJBS/ELN_USYD_Honours/issues/7)
+[KBS14-2](https://github.com/KlementineJBS/ELN_USYD_Honours/issues/7) - 13%
 
-[KBS14-3](https://github.com/KlementineJBS/ELN_USYD_Honours/issues/9)
+[KBS14-3](https://github.com/KlementineJBS/ELN_USYD_Honours/issues/9) - 24%, reaction spilled
 
-[KBS14-4](https://github.com/KlementineJBS/ELN_USYD_Honours/issues/13)
+[KBS14-4](https://github.com/KlementineJBS/ELN_USYD_Honours/issues/13) - 53% 
 
-[KBS14-5](https://github.com/KlementineJBS/ELN_USYD_Honours/issues/15)
+[KBS14-5](https://github.com/KlementineJBS/ELN_USYD_Honours/issues/15) - 80% wet, still being purified 
 
 ### PhD
 
-[KBS14-6](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/5)
+[KBS14-6](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/5) - 67% 

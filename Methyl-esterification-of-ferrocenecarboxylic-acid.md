@@ -44,3 +44,7 @@ ESI LRMS _m/z_: 244.03 [M+H], 267.03 [M+Na]
 [KBS14-6](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/5) - 67% 
 
 [KBS14-7](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/12) - reaction left incomplete, estimated ~1/6 of crude weight was product
+
+[KBS14-8](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/13)
+
+[KBS14-9](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/14)

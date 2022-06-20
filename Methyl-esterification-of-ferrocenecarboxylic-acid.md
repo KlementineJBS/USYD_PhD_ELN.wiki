@@ -47,4 +47,4 @@ ESI LRMS _m/z_: 244.03 [M+H], 267.03 [M+Na]
 
 [KBS14-8](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/13) - 70%, slightly wet
 
-[KBS14-9](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/14)
+[KBS14-9](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/14) - 34%, impure

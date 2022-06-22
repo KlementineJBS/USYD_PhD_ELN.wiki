@@ -23,12 +23,14 @@ _Peaks at 4.11 (), 4.17 (t, 2H), 4.26 (d, 2H)_
 
 ### Honours 
 
-[KBS15-1](https://github.com/KlementineJBS/ELN_USYD_Honours/issues/6)
+[KBS15-1](https://github.com/KlementineJBS/ELN_USYD_Honours/issues/6) - 44%
 
-[KBS15-2](https://github.com/KlementineJBS/ELN_USYD_Honours/issues/16)
+[KBS15-2](https://github.com/KlementineJBS/ELN_USYD_Honours/issues/16) - 101%, some residual solvent
 
-[KBS15-3](https://github.com/KlementineJBS/ELN_USYD_Honours/issues/20)
+[KBS15-3](https://github.com/KlementineJBS/ELN_USYD_Honours/issues/20) - 54%
 
 ### PhD
 
-[KBS15-4](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/6)
+[KBS15-4](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/6) - 98%, some residual water
+
+[KBS15-5](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/14) - 95%, traces of ethyl acetate

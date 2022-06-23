@@ -30,11 +30,13 @@ _m/z_: 477 [M+H], 499 [M+Na]
 
 ## Attempts 
 
+### Honours
+
+[KBS10-2](https://github.com/KlementineJBS/ELN_USYD_Honours/issues/4) 
+
 ### PhD
 
 [KBS10-3](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/3)
 
-### Honours
 
-[KBS10-2](https://github.com/KlementineJBS/ELN_USYD_Honours/issues/4) 
 

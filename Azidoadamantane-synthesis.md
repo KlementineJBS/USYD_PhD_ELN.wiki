@@ -28,6 +28,9 @@ Goofy's or vanillin
 
 [APCI] m/z 177.1 [M]+.
 
+[20210416_KBS11-1 APCI.pdf](https://github.com/KlementineJBS/USYD_PhD_ELN/files/8964758/20210416_KBS11-1.APCI.pdf)
+
+
 ## Attempts 
 
 ### Honours

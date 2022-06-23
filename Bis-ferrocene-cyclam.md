@@ -19,7 +19,7 @@
 
 ### Azidomethylferrocene synthesis 
 
-</p align="center">
+<p align="center">
 <img width="400" src="https://user-images.githubusercontent.com/78768991/175225535-267238b1-1520-4002-bb32-c1cb02dfba89.png">
 </p>
 

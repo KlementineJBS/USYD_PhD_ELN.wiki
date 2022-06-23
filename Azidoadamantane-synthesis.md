@@ -1,3 +1,5 @@
+**NOTE: This reaction is currently hold as complications with synthesis have led to purchasing the azidoadamantane commercially.**
+
 ## Method 
 
 1-bromo-adamantane (257 mg, 1.19 mmol) and TMSN3 (0.3 mL, 2.33 mmol, 2 equiv.) were dissolved in anhydrous DCM (4 mL). Under a nitrogen atmosphere, SnCl4 (1 M in DCM, 0.35 mL, 0.3 equiv.) was added and the mixture was refluxed for 24 hours. The reaction was cooled to 0 °C and quenched with water (15 mL). The mixture was extracted with EtOAc (3 x 10 mL) and the combined organic extracts were washed with brine (10 mL) before being concentrated under reduced pressure. The mixture was purified using flash column chromatography (hexane = 100%) to yield an amorphous solid (153 mg, 73%). 

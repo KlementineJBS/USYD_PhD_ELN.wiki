@@ -6,9 +6,10 @@
 
 Prepared according to a literature procedure.2 KBS9-2 (1.89 g, 4.34 mmol) was suspended in methanol (30 mL) and NaOH (2.5 M, 30 mL) was added. The mixture was left to stir for 2 hours before di-tert-butyl dicarbonate (2 mL, mmol) was added. The mixture was stirred at room temperature for 24 hours before additional di-tert-butyl dicarbonate (1 mL) was added. After an additional 24 hours of stirring at room temperature, the mixture was filtered in vacuo, washed with water (3 x 20 mL) and dried at the pump to yield a white powder (1.12 g, 54%). 
 
-**TLC Conditions**
+### TLC Conditions
 
 60:40 EtOAc/hexane, permanganate stain
+
 
 ## Characterisation 
 
@@ -25,6 +26,7 @@ _m/z_: 477 [M+H], 499 [M+Na]
 ### IR
 
 [KBS10-2.0 IR data.zip](https://github.com/KlementineJBS/ELN_USYD_Honours/files/7174760/KBS10-2.0.IR.data.zip)
+
 
 ## Attempts 
 

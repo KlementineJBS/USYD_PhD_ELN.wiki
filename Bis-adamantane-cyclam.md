@@ -8,9 +8,9 @@
 
 [[Azidoadamantane synthesis]] - 73%
 
-[[Azidoadamantane and bis-proparygl cyclam click-coupling]] - 72%
+[[Azidoadamantane and bis-proparygl cyclam click-coupling]] - 72%, not on GitHub
 
-[[Bis-adamantane cyclam deprotection]] - 97%
+[[Bis-adamantane cyclam deprotection]] - 97%, not on GitHub
 
 
 ## Synthetic route 

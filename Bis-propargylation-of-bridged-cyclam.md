@@ -16,6 +16,6 @@ Spectroscopic values were in agreement with those reported in the [literature](h
 
 ## Attempts 
 
-Previous attempts not on GitHub.
+Earlier attempts not on GitHub.
 
 [KBS9-3](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/1) - 72%

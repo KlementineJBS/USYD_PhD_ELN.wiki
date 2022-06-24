@@ -2,5 +2,10 @@
 
 [[Bis-adamantane cyclam]]
 
-[[Bis-ferrocene cyclam]]
+[[Bis-methylferrocene cyclam]]
 
+# Linear amine compounds 
+
+[[Bis-adamantane hexadiamine]]
+
+[[Bis-methylferrocene hexadiamine]]

@@ -15,3 +15,13 @@ This part of the project focuses on attaching different pendant groups to the cy
 
 ![Cyclam target compounds for GitHub](https://user-images.githubusercontent.com/78768991/175459010-fa4b2f98-6f13-4326-8722-5fdbc23ea2c2.png)
 
+
+# Linear amine derivatives
+
+Previous work in the Rutledge and Todd groups has indicated that "open cyclam" i.e. linear polyamine scaffolds show promising activity against Mtb. So far, only polyamines with naphthyl pendant groups have been tested, and we are interested in trialling alternative bulky, hydrophobic pendant groups. The proposed work involves coupling the azidomethylferrocene and azidoadamantane used in the work above to linear polymine scaffolds. 
+
+See [OSTB Series 4](https://github.com/OpenSourceTB/OSTB_Series4_OpenCyclams) for more about the open cyclam series. 
+
+![Open Cyclam diaminohexane targets](https://user-images.githubusercontent.com/78768991/175466085-9d19b6a9-998a-43c4-99aa-63c708fff8d1.png)
+
+

@@ -4,6 +4,10 @@
 
 Di-tert-butyl dicarbonate (3.6 mL, 15.66 mmol) in chloroform (12 mL) was added dropwise to a solution of 1,6-diaminohexane (745 mg, 6.41 mmol) in chloroform (18 mL). The mixture was left to stir for 25 hours at room temperature before being concentrated at reduced pressure. The residue was diluted with water (40 mL) and extracted with chloroform (3 x 40 mL). The combined organic extracts were washed with aqueous NaHCO3 (40 mL) and with brine (40 mL), then dried over MgSO¬4. After being concentrated under reduced pressure, the compound was purified by flash column chromatography (EtOAc:hexane = 1:4) to yield a white crystalline powder (1.44 g, 71%).
 
+<p align="center">
+<img width="600" src="https://user-images.githubusercontent.com/78768991/175467301-5b24611e-1255-4484-9b95-b36b950afddd.png">
+</p>
+
 
 ## Characterisation 
 

@@ -1,13 +1,18 @@
 ## Method 
 
-**TLC Conditions**
+(From [KBS14-8](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/13))
 
-40:60 EtOAc:hexane 
+Ferrocenecarboxylic acid (208 mg, 0.904 mmol) was dissolved in dimethyl carbonate (4 mL) and DBU (0.16 mL, 1.04 mmol, 1.2 equiv.) was added. The reaction was refluxed for 5 hours and additional DBU (0.06 mL, 0.347 mmol, 0.4 equiv.) was added. The reaction was refluxed for a further 17 hours and cooled to room temperature before being diluted with water (10 ml) and brine (30 mL). The mixture was extracted with ethyl acetate (3 x 45 mL), washed with HCl (1 M, 2 x 100 mL), then NaHCO3 (sat., 2 x 100 mL) and brine (100 mL). The organic extract was dried over MgSO4 and concentrated under reduced pressure to yield a red crystalline product (155 mg, 70%).
 
-vanillin or iodine, UV
+<p align="center">
+<img width="600" src="https://user-images.githubusercontent.com/78768991/175463523-32039e5c-2b2a-4749-8988-1fd59e130078.png">
+</p>
+
+### TLC Conditions
+
+40:60 EtOAc:hexane, UV
 
 ## Characterisation 
-
 
 ### NMR 
 
@@ -25,6 +30,7 @@ ESI LRMS _m/z_: 244.03 [M+H], 267.03 [M+Na]
 [20210517_KBS14-2.d.zip](https://github.com/KlementineJBS/ELN_USYD_Honours/files/6490574/20210517_KBS14-2.d.zip)
 
 [20210517_KBS14-2.pdf](https://github.com/KlementineJBS/ELN_USYD_Honours/files/6490576/20210517_KBS14-2.pdf)
+
 
 ## Attempts 
 

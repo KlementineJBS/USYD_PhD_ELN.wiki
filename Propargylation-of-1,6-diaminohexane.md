@@ -1,6 +1,9 @@
 ## Method 
 
-None found so far.
+<p align="center">
+<img width="600" src="https://user-images.githubusercontent.com/78768991/175467398-ea6fafdc-f38d-431b-847f-46c383ee3170.png">
+</p>
+
 
 ## Characterisation 
 

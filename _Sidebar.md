@@ -6,6 +6,6 @@
 
 # Linear amine compounds 
 
-[[Bis-adamantane hexadiamine]]
+[[Bis-adamantane diaminohexane]]
 
-[[Bis-methylferrocene hexadiamine]]
+[[Bis-methylferrocene diaminohexane]]

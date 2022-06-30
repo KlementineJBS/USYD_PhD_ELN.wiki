@@ -12,6 +12,7 @@
 
 [[Azidation of ferrocenylmethanol]] - 45%
 
+[[Click coupling of azidomethylferrocene and bis-propargyl cyclam]]
 
 ## Synthetic route 
 

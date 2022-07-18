@@ -14,6 +14,8 @@
 
 [[Click coupling of azidomethylferrocene and bis-propargyl cyclam]]
 
+[[Deprotection of bis methylferrocene cyclam]]
+
 ## Synthetic route 
 
 ![Full bis-methylferrocenyl cyclam synthesis](https://user-images.githubusercontent.com/78768991/175225323-6c8e3a3b-f514-4e01-909d-316a3207cbef.png)

@@ -41,3 +41,5 @@ _Peaks at 4.11 (m, 7H), 4.17 (t, 2H), 4.26 (d, 2H)_
 [KBS15-4](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/6) - 98%, some residual water
 
 [KBS15-5](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/15) - 95%, traces of ethyl acetate
+
+[KBS15-6](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/18) - 104%, traces of ethyl acetate

@@ -9,3 +9,5 @@
 [[Bis-adamantane diaminohexane]]
 
 [[Bis-methylferrocene diaminohexane]]
+
+[[Bis-napthyl linear amines]]

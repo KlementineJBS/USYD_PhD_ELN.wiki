@@ -16,3 +16,11 @@ None so far.
 [KBS17-1](https://github.com/KlementineJBS/ELN_USYD_Honours/issues/12) - product not recovered
 
 [KBS17-2](https://github.com/KlementineJBS/ELN_USYD_Honours/issues/22) - product not recovered
+
+### PhD
+
+[KBS17-3](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/19) - desired product produced but lost during purification. Instead, side product (mono-propargylated diaminohexane) was recovered in a yield of 38%
+
+[KBS17-4](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/22) - in progress
+
+[KBS17-4](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/23) - in progress 

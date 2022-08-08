@@ -10,7 +10,7 @@
 
 [[Reduction to ferrocenylmethanol]] - 98%
 
-[[Azidation of ferrocenylmethanol]] - 45%
+[[Azidation of ferrocenylmethanol]] - 64%
 
 [[Click coupling of azidomethylferrocene and bis-propargyl cyclam]]
 

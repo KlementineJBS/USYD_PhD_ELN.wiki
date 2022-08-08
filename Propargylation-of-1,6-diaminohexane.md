@@ -21,6 +21,6 @@ None so far.
 
 [KBS17-3](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/19) - desired product produced but lost during purification. Instead, side product (mono-propargylated diaminohexane) was recovered in a yield of 38%
 
-[KBS17-4](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/22) - in progress
+[KBS17-4](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/22) - 26% bis product, 36% mono product
 
-[KBS17-4](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/23) - in progress 
+[KBS17-45](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/23) - 10% bis product

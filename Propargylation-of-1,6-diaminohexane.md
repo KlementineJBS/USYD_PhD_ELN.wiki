@@ -24,3 +24,5 @@ None so far.
 [KBS17-4](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/22) - 26% bis product, 36% mono product
 
 [KBS17-5](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/23) - 10% bis product
+
+[KBS17-6](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/28) - incomplete

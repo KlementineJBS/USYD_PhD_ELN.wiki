@@ -12,9 +12,9 @@
 
 [[Azidation of ferrocenylmethanol]] - 64%
 
-[[Click coupling of azidomethylferrocene and bis-propargyl cyclam]]
+[[Click coupling of azidomethylferrocene and bis-propargyl cyclam]] - 91% 
 
-[[Deprotection of bis methylferrocene cyclam]]
+[[Deprotection of bis methylferrocene cyclam]] - 114% (wet)
 
 ## Synthetic route 
 

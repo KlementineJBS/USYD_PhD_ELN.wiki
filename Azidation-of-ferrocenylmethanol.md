@@ -11,6 +11,8 @@
 
 # Characterisation 
 
+[See literature values here.](https://pubs.rsc.org/en/content/articlehtml/2022/py/d1py01211h)
+
 ### NMR
 
 [KBS16-4_1.zip](https://github.com/KlementineJBS/USYD_PhD_ELN/files/9006160/KBS16-4_1.zip)
@@ -25,8 +27,6 @@
 
 [KBS16-4.0.zip](https://github.com/KlementineJBS/USYD_PhD_ELN/files/9007608/KBS16-4.0.zip)
 [KBS16-4.pdf](https://github.com/KlementineJBS/USYD_PhD_ELN/files/9007609/KBS16-4.)
-
-[See literature values here.](https://pubs.rsc.org/en/content/articlehtml/2022/py/d1py01211h)
 
 
 # Attempts

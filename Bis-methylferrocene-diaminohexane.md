@@ -1,8 +1,8 @@
 ## Steps
 
-[[Boc protection of 1,6-diaminohexane]]
+[[Boc protection of 1,6-diaminohexane]] - 71%
 
-[[Propargylation of 1,6-diaminohexane]]
+[[Propargylation of 1,6-diaminohexane]] - 26%
 
 [[Methyl esterification of ferrocenecarboxylic acid]] -  70%
 

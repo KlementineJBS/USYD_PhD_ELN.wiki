@@ -8,4 +8,4 @@
 
 [[Reduction to ferrocenylmethanol]] - 98%
 
-[[Azidation of ferrocenylmethanol]] - 45%
+[[Azidation of ferrocenylmethanol]] - 64%

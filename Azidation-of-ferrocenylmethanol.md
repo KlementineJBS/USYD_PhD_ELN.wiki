@@ -33,4 +33,4 @@ _1H NMR (300 MHz, Chloroform-d) δ 4.24 (m, 2H), 4.20 (m, 2H), 4.17 (s, 5H), 4.1
 
 [KBS16-4](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/17) - 64%
 
-[KBS16-5](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/27) - incomplete
+[KBS16-5](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/27) - 64%

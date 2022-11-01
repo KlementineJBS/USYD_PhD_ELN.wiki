@@ -25,4 +25,10 @@ None so far.
 
 [KBS17-5](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/23) - 10% bis product
 
-[KBS17-6](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/28) - incomplete
+[KBS17-6](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/28) - 53% yield of combined mono/bis product 
+
+[KBS17-7](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/32) - 4% bis, 3% mixed, 23% mono product
+
+[KBS17-8](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/33) - 5% bis, 15% mono, 46% mixed mono + SM 
+
+[KBS17-9](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/45) - not started

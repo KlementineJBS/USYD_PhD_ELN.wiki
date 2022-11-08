@@ -7,3 +7,5 @@
 [[Azidoadamantane synthesis]] - 73%
 
 [[Click coupling of azidoadamantane and bis-propargyl 1,6-diaminohexane]] - 109%
+
+[[Deprotection of bis-adamantyl 1,6-diaminohexane]]

@@ -37,3 +37,20 @@
 | 8H | Y | No | No | Yes | Yes |
 | 8I | Y | No | No | Yes | Yes |
 | 8J | No | Y | No | Yes | Yes |
+
+### IR Data
+
+[BG_8A.pdf](https://github.com/KlementineJBS/USYD_PhD_ELN/files/9958138/BG_8A.pdf)
+[BG_8B.pdf](https://github.com/KlementineJBS/USYD_PhD_ELN/files/9958139/BG_8B.pdf)
+[BG_8C.pdf](https://github.com/KlementineJBS/USYD_PhD_ELN/files/9958140/BG_8C.pdf)
+[BG_8D.pdf](https://github.com/KlementineJBS/USYD_PhD_ELN/files/9958141/BG_8D.pdf)
+[BG_8E.pdf](https://github.com/KlementineJBS/USYD_PhD_ELN/files/9958142/BG_8E.pdf)
+[BG_8F.pdf](https://github.com/KlementineJBS/USYD_PhD_ELN/files/9958143/BG_8F.pdf)
+[BG_8G.pdf](https://github.com/KlementineJBS/USYD_PhD_ELN/files/9958144/BG_8G.pdf)
+[BG_8H.pdf](https://github.com/KlementineJBS/USYD_PhD_ELN/files/9958145/BG_8H.pdf)
+[BG_8I.pdf](https://github.com/KlementineJBS/USYD_PhD_ELN/files/9958147/BG_8I.pdf)
+[BG_8J.pdf](https://github.com/KlementineJBS/USYD_PhD_ELN/files/9958148/BG_8J.pdf)
+
+
+
+

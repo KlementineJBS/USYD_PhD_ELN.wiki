@@ -11,3 +11,7 @@
 [[Bis-methylferrocene diaminohexane]]
 
 [[Bis-napthyl linear amines]]
+
+# Breaking Good 
+
+[[SSP Class - Sem 2, 2022]]

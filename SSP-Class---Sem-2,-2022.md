@@ -30,7 +30,7 @@
 | 8A - impure| No | Y, but redo when pure | No | Yes | Yes |
 | 8B | No | Y | No | Yes | Yes |
 | 8C | No | No | No | Yes | Yes |
-| 8D - impure| No | No | No | Yes | Yes |
+| 8D - impure| Y, but redo when pure | No | No | Yes | Yes |
 | 8E | No | No | No | Yes | Yes |
 | 8F | Y | Y | No | Yes | Yes |
 | 8G | Y | No | No | Yes | Yes |

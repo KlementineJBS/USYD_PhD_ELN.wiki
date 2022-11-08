@@ -26,7 +26,7 @@
 ## Characterisation data
 
 | Compound  | hi-res NMR (x2) | IR | Rf | LRMS | HRMS |
-| ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 8A - impure| No | Y, but redo when pure | No | Yes | Yes |
 | 8B | No | Y | No | Yes | Yes |
 | 8C | No | No | No | Yes | Yes |

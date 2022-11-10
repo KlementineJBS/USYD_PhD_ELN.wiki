@@ -38,9 +38,11 @@
 | 8I | Y | [BG_8I.pdf](https://github.com/KlementineJBS/USYD_PhD_ELN/files/9958147/BG_8I.pdf) | 0.59** | Yes | Yes |
 | 8J | No |[BG_8J.pdf](https://github.com/KlementineJBS/USYD_PhD_ELN/files/9958148/BG_8J.pdf) | 0.50** | Yes | Yes |
 
-[*] Solvent system is ammnoium hydroxide:methanol:dichloromethane = 1:9:90 
-[**] Solvent system is ethyl acetate:petroleum benzine = 20:80, with 3 drops triethylamine 
-[***] Solvent system is ammnoium hydroxide:methanol:dichloromethane = 0.25:2.25:90
+[*] Solvent system is ammnoium hydroxide:methanol:dichloromethane = 1:9:90
+ 
+** Solvent system is ethyl acetate:petroleum benzine = 20:80, with 3 drops triethylamine 
+
+*** Solvent system is ammnoium hydroxide:methanol:dichloromethane = 0.25:2.25:90
 
 ### IR Data
 

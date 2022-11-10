@@ -30,7 +30,7 @@
 | 8A - impure| No | Y, but redo when pure | No | Yes | Yes |
 | 8B | No | [BG_8B.pdf](https://github.com/KlementineJBS/USYD_PhD_ELN/files/9958139/BG_8B.pdf) | 0.50* | Yes | Yes |
 | 8C | No | [BG_8C.pdf](https://github.com/KlementineJBS/USYD_PhD_ELN/files/9958140/BG_8C.pdf) | 0.45* | Yes | Yes |
-| 8D - impure| No | Y, but redo when pure | No | Yes | Yes |
+| 8D - impure| No | Y, but redo when pure | 0.16*** | Yes | Yes |
 | 8E | No | [BG_8E.pdf](https://github.com/KlementineJBS/USYD_PhD_ELN/files/9958142/BG_8E.pdf) | 0.41* | Yes | Yes |
 | 8F | Y | [BG_8F.pdf](https://github.com/KlementineJBS/USYD_PhD_ELN/files/9958143/BG_8F.pdf) | 0.51* | Yes | Yes |
 | 8G | Y | [BG_8G.pdf](https://github.com/KlementineJBS/USYD_PhD_ELN/files/9958144/BG_8G.pdf) | 0.47* | Yes | Yes |
@@ -40,6 +40,7 @@
 
 * Solvent system is ammnoium hydroxide:methanol:dichloromethane = 1:9:90 
 ** Solvent system is ethyl acetate:petroleum benzine = 20:80, with 3 drops triethylamine 
+*** Solvent system is ammnoium hydroxide:methanol:dichloromethane = 0.25:2.25:90
 
 ### IR Data
 

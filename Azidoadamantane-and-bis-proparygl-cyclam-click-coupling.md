@@ -6,7 +6,9 @@ Prepared by a procedure adapted from [Spain et al.](https://doi.org/10.1021/acs.
 
 # Characterisation 
 
-**1H NMR** (300 MHz, CDCl3) δ 7.55 (d, J = 36.3 Hz, 2H), 5.30 (s, 1H), 3.77 (s, 6H), 3.36 (s, 12H), 2.61 (d, J = 6.0 Hz, 4H), 2.47 (t, J = 6.4 Hz, 5H), 2.23 (d, J = 2.6 Hz, 25H), 1.79 (q, J = 2.8 Hz, 25H), 1.66 (d, J = 2.7 Hz, 0H), 1.42 (d, J = 4.9 Hz, 27H). **FTIR (ATR)** νmax/cm-1: 2908, 2852, 2085, 1684. 
+**1H NMR** (300 MHz, CDCl3) δ 7.55 (d, J = 36.3 Hz, 2H), 5.30 (s, 1H), 3.77 (s, 6H), 3.36 (s, 12H), 2.61 (d, J = 6.0 Hz, 4H), 2.47 (t, J = 6.4 Hz, 5H), 2.23 (d, J = 2.6 Hz, 25H), 1.79 (q, J = 2.8 Hz, 25H), 1.66 (d, J = 2.7 Hz, 0H), 1.42 (d, J = 4.9 Hz, 27H). 
+
+**FTIR (ATR)** νmax/cm-1: 2908, 2852, 2085, 1684. 
 
 # Attempts
 

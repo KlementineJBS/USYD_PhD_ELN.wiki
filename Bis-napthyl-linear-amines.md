@@ -9,3 +9,5 @@
 [[Azidation of 1-naphthylamine]]
 
 [[Click coupling of 1 azidonaphthyl and propargyl alcohol]] - 67%
+
+[[Appel reaction on KBS28]]

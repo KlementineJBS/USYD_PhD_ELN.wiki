@@ -2,7 +2,7 @@
 
 [[Boc protection of 1,8-diaminooctane]]
 
-[[Azidation of 1-naphthylamine]]
+[[Azidation of 1-naphthylamine]] - 51%
 
 [[Click coupling of 1 azidonaphthyl and propargyl alcohol]] - 67%
 

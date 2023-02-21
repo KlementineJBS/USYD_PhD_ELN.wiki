@@ -4,9 +4,9 @@
 
 # Steps 
 
-[[Boc protection of 1,6-diaminohexane]]
+[[Boc protection of 1,6-diaminohexane]] - 71%
 
-[[Boc protection of 1,8-diaminooctane]]
+[[Boc protection of 1,8-diaminooctane]] - 100%
 
 [[Azidation of 1-naphthylamine]] - 51%
 

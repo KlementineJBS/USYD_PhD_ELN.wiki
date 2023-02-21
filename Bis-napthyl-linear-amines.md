@@ -1,3 +1,9 @@
+# Synthetic route
+
+![Full bis-naphthylamine open cyclam synthesis](https://user-images.githubusercontent.com/78768991/220256201-fcdfab29-7f25-4140-b4e7-0f399fe67f6e.png)
+
+# Steps 
+
 [[Boc protection of 1,6-diaminohexane]]
 
 [[Boc protection of 1,8-diaminooctane]]
@@ -9,3 +15,5 @@
 [[Appel reaction on KBS28]] - 75%
 
 [[N alkylation with KBS29]]
+
+

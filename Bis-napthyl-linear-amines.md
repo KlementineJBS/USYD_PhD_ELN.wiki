@@ -8,4 +8,4 @@
 
 [[Appel reaction on KBS28]] - 75%
 
-[[N-alkylation with **KBS29**]]
+[[N alkylation with **KBS29**]]

@@ -1,3 +1,12 @@
+# Method 
+
+Currently attempting bis-alkylation of the unprotected diamine, following a method from [this paper](https://doi.org/10.1021/acs.orglett.1c03950). 
+
+Trying to control/limit alkylation by: 
+- diluting alkylating agent and adding dropwise over a long period
+- keeping reaction times short
+- keeping reaction temperature low
+
 # Attempts
 
 [KBS30-1](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/58) - incomplete

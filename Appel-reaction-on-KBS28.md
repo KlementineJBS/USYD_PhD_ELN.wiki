@@ -1,3 +1,5 @@
+![image](https://user-images.githubusercontent.com/78768991/220258269-73cdd475-3daf-4a29-b2e2-06bfe30a4a0f.png)
+
 # Method 
 
 **KBS28** (1.08 mmol) was dissolved in DCM (2 mL) and CBr4 (427 mg, 1.30 mmol, 1.2 equiv.) and triphenylphosphine (338 mg, 1.30 mmol, 1.2 equiv.) were added. The reaction mixture was left to stir at room temperature under nitrogen for 20 hours, before more DCM (3 mL) was added. After an additional four hours stirring, more CBr4 (214 mg, 0.653 mmol, 0.6 equiv.) and triphenylphosphine (166 mg, 0.633 mmol, 0.6 equiv.) was added and the reaction was stirred for a further 20 hours. 

@@ -25,6 +25,20 @@ Partial assignment (using numbers from MestreNova prediction):  δ 7.49 (triazol
 
 Peak at 897.34 [M+Na]. Can see minor peak at 655 (indicates mono click coupling product). 
 
+### HRMS 
+
+HiRes ESI MeOH pos [M+Na]+ 0.2 ppm
+
+[20221130_Service_HiRes_ESI_000017-full.pdf](https://github.com/KlementineJBS/USYD_PhD_ELN/files/10792430/20221130_Service_HiRes_ESI_000017-full.pdf)
+
+[20221130_Service_HiRes_ESI_000017.pdf](https://github.com/KlementineJBS/USYD_PhD_ELN/files/10792432/20221130_Service_HiRes_ESI_000017.pdf)
+
+### FTIR
+
+[KBS24-1.pdf](https://github.com/KlementineJBS/USYD_PhD_ELN/files/9985751/KBS24-1.pdf)
+[KBS24-1.0.zip](https://github.com/KlementineJBS/USYD_PhD_ELN/files/9985753/KBS24-1.0.zip)
+
+
 # Attempts 
 
 [KBS24-1](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/44) - 70%

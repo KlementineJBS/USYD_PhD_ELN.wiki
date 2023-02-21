@@ -1,3 +1,6 @@
+
+![image](https://user-images.githubusercontent.com/78768991/220254072-50f4fdc3-8688-403a-baa8-a42d44511834.png)
+
 # Method 
 
 Currently attempting bis-alkylation of the unprotected diamine, following a method from [this paper](https://doi.org/10.1021/acs.orglett.1c03950). 

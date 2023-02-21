@@ -1,6 +1,10 @@
-![KBS22 linear amine click coupling with azidoadamantane](https://user-images.githubusercontent.com/78768991/185821843-40c45f22-fba5-4f94-bf92-3d9e6d62865b.png
+![KBS22 linear amine click coupling with azidoadamantane](https://user-images.githubusercontent.com/78768991/185821843-40c45f22-fba5-4f94-bf92-3d9e6d62865b.png)
 
 # Method 
+
+Copper sulphate pentahydrate (16 mg, 0.063 mmol, 0.2 equiv.), sodium ascorbate (31 mg, 0.157 mmol, 0.5 equiv.) and 1-azidoadamantane (128 mg, 0.720 mmol, 2.3 equiv.) were added to a flask that was then evacuated and backfilled with nitrogen. Bis-propargyl diaminohexane **KBS17** (122.9 mg, 0.313 mmol) dissolved in THF (6 mL) and water (5 mL) were added. The reaction was stirred at room temperature for 3 days, then quenched with ammonium chloride (saturated, 5 mL) and extracted with DCM (3 x 10 mL). The combined organic extracts were washed with brine (15 mL), dried over magnesium sulphate and concentrated under reduced pressure before being purified by flash column chromatography (ethyl acetate in hexanes) to yield a crystalline white solid.
+
+*Note - long reaction time is due to strike action, resulting in the reaction not being checked for a long period.*
 
 # Characterisation 
 

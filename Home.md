@@ -25,14 +25,14 @@ Previous work in the Rutledge and Todd groups has indicated that "open cyclam" i
 
 ## Pendant group SAR
 
-So far, only polyamines with naphthyl pendant groups have been tested, and we are interested in trialling alternative bulky, hydrophobic pendant groups. The proposed work involves coupling the azidomethylferrocene and azidoadamantane used in the work above to linear polymine scaffolds.
+So far, only polyamines with naphthyl pendant groups have been tested, and we are interested in trialling alternative bulky, hydrophobic pendant groups. The proposed work involves coupling the [azidomethylferrocene](https://github.com/KlementineJBS/USYD_PhD_ELN/wiki/Bis-methylferrocene-diaminohexane) and [azidoadamantane](https://github.com/KlementineJBS/USYD_PhD_ELN/wiki/Bis-adamantane-diaminohexane) used in the work above to linear polymine scaffolds.
 
 ![Open Cyclam diaminohexane targets](https://user-images.githubusercontent.com/78768991/175466085-9d19b6a9-998a-43c4-99aa-63c708fff8d1.png)
 
 ## Chain length SAR
 
-We are also attempting to explore the effect of chain length by making a series of bis-naphthyl diaminoalkanes that differ only in chain length. Currently, three compounds of this type have been tested, with chain lengths of 2, 4 and 10 carbons. We are focusing on making derivatives with a chain length of 6, 8 and 12 carbons. 
+We are also attempting to explore the effect of chain length by making a series of bis-naphthyl diaminoalkanes that differ only in chain length. Currently, three compounds of this type have been tested, with chain lengths of 2, 4 and 10 carbons. We are focusing on making derivatives with a chain length of 6, 8 and 12 carbons. Click [here](https://github.com/KlementineJBS/USYD_PhD_ELN/wiki/Bis-napthyl-linear-amines) for synthetic details.
 
-![Chain length SAR](https://user-images.githubusercontent.com/78768991/220512166-5222fba4-8db9-4958-924b-3171da45d394.png)
+![Chain length SAR](https://user-images.githubusercontent.com/78768991/220512304-00d22edf-4f6a-427b-a8e2-ad1b36dc816b.png)
 
 See [OSTB Series 4](https://github.com/OpenSourceTB/OSTB_Series4_OpenCyclams) for more about the open cyclam series. 

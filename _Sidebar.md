@@ -17,5 +17,3 @@
 [[SSP Class - Sem 2, 2022]]
 
 [[Breaking Good 2023]]
-
-[[second new page]]

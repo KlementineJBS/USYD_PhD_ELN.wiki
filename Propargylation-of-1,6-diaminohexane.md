@@ -31,4 +31,8 @@ None so far.
 
 [KBS17-8](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/33) - 5% bis, 15% mono, 46% mixed mono + SM 
 
-[KBS17-9](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/45) - not started
+[KBS17-9](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/45) -
+
+[KBS17-10](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/50) - 18% bis, 19% mono, 3% mixed
+
+[KBS17-11](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/51) - 

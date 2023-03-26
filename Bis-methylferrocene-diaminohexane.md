@@ -11,3 +11,5 @@
 [[Azidation of ferrocenylmethanol]] - 64%
 
 [[Click coupling of azidomethylferrocene and bis-propargyl 1,6-diaminohexane]] - 70%
+
+[[Deprotection of bis-methylferrocene-1,6-diaminohexane]] - to do

@@ -18,7 +18,8 @@ H335 - May cause respiratory irritation
 
 H373 - May cause damage to organs through prolonged or repeated exposure
 
-### Codes that warrant review
+
+**Codes that warrant review**
 
 H301 - Toxic if swallowed
 

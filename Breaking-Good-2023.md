@@ -26,3 +26,8 @@ H301 - Toxic if swallowed
 H332 - Harmful if inhaled 
 
 H351 - May cause cancer
+
+![image](https://user-images.githubusercontent.com/78768991/229398247-855b5eea-733a-4b5f-8a01-db4011951d2e.png)
+![image](https://user-images.githubusercontent.com/78768991/229398301-da71272a-d11a-435a-87ea-6aa038422ae8.png)
+![image](https://user-images.githubusercontent.com/78768991/229398333-e81ef18d-7c13-47b5-b299-ea11b64af321.png)
+![image](https://user-images.githubusercontent.com/78768991/229398360-be3c394f-ee13-4a78-88b8-ed0d4e19fb12.png)

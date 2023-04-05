@@ -21,11 +21,18 @@ H373 - May cause damage to organs through prolonged or repeated exposure
 
 **Codes that warrant review**
 
+*These can still be used but with caution*
+
 H301 - Toxic if swallowed
 
-H332 - Harmful if inhaled 
+H332 - Harmful if inhaled (if a solid - liquids are more dangerous)
 
-H351 - May cause cancer
+
+
+
+
+
+
 
 ![image](https://user-images.githubusercontent.com/78768991/229398247-855b5eea-733a-4b5f-8a01-db4011951d2e.png)
 ![image](https://user-images.githubusercontent.com/78768991/229398301-da71272a-d11a-435a-87ea-6aa038422ae8.png)

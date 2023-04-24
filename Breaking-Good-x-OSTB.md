@@ -1,0 +1,1 @@
+Some compounds previously made in the Breaking Good workshops are to be tested against TB as well.

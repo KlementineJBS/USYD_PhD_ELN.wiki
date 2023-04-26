@@ -1,5 +1,7 @@
 Some compounds previously made in the Breaking Good workshops are to be tested against TB as well.
 
+### H NMR
+
 [2022 DDIxBG HS workshop compounds NMR check.pdf](https://github.com/KlementineJBS/USYD_PhD_ELN/files/11307765/2022.DDIxBG.HS.workshop.compounds.NMR.check.pdf)
 
 [2022_BG_4C check_1.zip](https://github.com/KlementineJBS/USYD_PhD_ELN/files/11307770/2022_BG_4C.check_1.zip)
@@ -14,3 +16,11 @@ Some compounds previously made in the Breaking Good workshops are to be tested a
 
 [2022_BG_4I check_1.zip](https://github.com/KlementineJBS/USYD_PhD_ELN/files/11307768/2022_BG_4I.check_1.zip)
 
+
+### LRMS
+
+[2022_BG_4G.pdf](https://github.com/KlementineJBS/USYD_PhD_ELN/files/11329601/2022_BG_4G.pdf)
+[2022_BG_4F.pdf](https://github.com/KlementineJBS/USYD_PhD_ELN/files/11329602/2022_BG_4F.pdf)
+[2022_BG_4E.pdf](https://github.com/KlementineJBS/USYD_PhD_ELN/files/11329603/2022_BG_4E.pdf)
+[2022_BG_4I.pdf](https://github.com/KlementineJBS/USYD_PhD_ELN/files/11329604/2022_BG_4I.pdf)
+[2022_BG_4H.pdf](https://github.com/KlementineJBS/USYD_PhD_ELN/files/11329605/2022_BG_4H.pdf)

@@ -19,6 +19,13 @@ Some compounds previously made in the Breaking Good workshops are to be tested a
 
 ### LRMS
 
+[2022_BG_4E.d.zip](https://github.com/KlementineJBS/USYD_PhD_ELN/files/11329615/2022_BG_4E.d.zip)
+[BG_4F.d.zip](https://github.com/KlementineJBS/USYD_PhD_ELN/files/11329616/BG_4F.d.zip)
+[2022_BG_4G.d.zip](https://github.com/KlementineJBS/USYD_PhD_ELN/files/11329617/2022_BG_4G.d.zip)
+[BG_4H.d.zip](https://github.com/KlementineJBS/USYD_PhD_ELN/files/11329618/BG_4H.d.zip)
+[BG_4I.d.zip](https://github.com/KlementineJBS/USYD_PhD_ELN/files/11329619/BG_4I.d.zip)
+
+
 [2022_BG_4G.pdf](https://github.com/KlementineJBS/USYD_PhD_ELN/files/11329601/2022_BG_4G.pdf)
 [2022_BG_4F.pdf](https://github.com/KlementineJBS/USYD_PhD_ELN/files/11329602/2022_BG_4F.pdf)
 [2022_BG_4E.pdf](https://github.com/KlementineJBS/USYD_PhD_ELN/files/11329603/2022_BG_4E.pdf)

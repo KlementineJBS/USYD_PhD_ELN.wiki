@@ -1,16 +1,16 @@
 ## Steps 
 
-[[Bridging of cyclam]] - 78%
+[[KBS1: Bridging of cyclam]] - 78%
 
-[[Bis-propargylation of bridged cyclam]] - 98%
+[[KBS9: Bis-propargylation of bridged cyclam]] - 98%
 
-[[Bis-propargyl cyclam bridge removal and boc protection]] - 54%
+[[KBS10: Bis-propargyl cyclam bridge removal and boc protection]] - 54%
 
-[[Azidoadamantane synthesis]] - 73%
+[[KBS11: Azidoadamantane synthesis]] - 73%
 
-[[Azidoadamantane and bis-proparygl cyclam click-coupling]] - 72%
+[[KBS12: Azidoadamantane and bis-proparygl cyclam click-coupling]] - 72%
 
-[[Bis-adamantane cyclam deprotection]] - 97%
+[[KBS13: Bis-adamantane cyclam deprotection]] - 97%
 
 
 ## Synthetic route 

@@ -1,20 +1,20 @@
 ## Steps 
 
-[[Bridging of cyclam]] - 78%
+[[KBS1: Bridging of cyclam]] - 78%
 
-[[Bis-propargylation of bridged cyclam]] - 98%
+[[KBS9: Bis-propargylation of bridged cyclam]] - 98%
 
-[[Bis-propargyl cyclam bridge removal and boc protection]] -  54%
+[[KBS10: Bis-propargyl cyclam bridge removal and boc protection]] -  54%
 
-[[Methyl esterification of ferrocenecarboxylic acid]] -  70%
+[[KBS14: Methyl esterification of ferrocenecarboxylic acid]] -  70%
 
-[[Reduction to ferrocenylmethanol]] - 98%
+[[KBS15: Reduction to ferrocenylmethanol]] - 98%
 
-[[Azidation of ferrocenylmethanol]] - 64%
+[[KBS16: Azidation of ferrocenylmethanol]] - 64%
 
-[[Click coupling of azidomethylferrocene and bis-propargyl cyclam]] - 91% 
+[[KBS18: Click coupling of azidomethylferrocene and bis-propargyl cyclam]] - 91% 
 
-[[Deprotection of bis methylferrocene cyclam]] - 114% (wet)
+[[KBS19: Deprotection of bis methylferrocene cyclam]] - 114% (wet)
 
 ## Synthetic route 
 

@@ -1,4 +1,4 @@
-Some compounds previously made in the Breaking Good workshops are to be tested against TB as well.
+Some compounds previously made in the Breaking Good workshops are to be tested against TB as well. Previous compounds are tabulated [here](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/68).
 
 ### H NMR
 

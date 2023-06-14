@@ -1,3 +1,8 @@
+
+[2023_BG_4C_1.pdf](https://github.com/KlementineJBS/USYD_PhD_ELN/files/11743136/2023_BG_4C_1.pdf)
+[2023_BG_4C_1.d.zip](https://github.com/KlementineJBS/USYD_PhD_ELN/files/11743138/2023_BG_4C_1.d.zip)
+
+
 # Fragment and thiourea safety
 
 **Codes deemed OK in previous workshops / in common high school pracs** 

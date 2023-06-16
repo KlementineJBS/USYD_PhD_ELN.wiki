@@ -11,4 +11,6 @@ Currently, Breaking Good operates a lab-based synthetic chemistry project involv
 
 Previously, Breaking Good synthetic workshops have created drug candidates for the [Open Source Malaria](https://github.com/OpenSourceMalaria) project. Since 2021, students have been making compounds from [Series 2](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles) of the Open Source Mycetoma project. More information on these contributions can be found by following the links below.
 
-[Breaking Good 2021 Undergraduate University Students](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Project:-2021-SSP) [Breaking Good 2022 High School Students](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Project:-2022-DDI-x-BG-Workshop)
+[Breaking Good 2021 Undergraduate University Students](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Project:-2021-SSP) 
+
+[Breaking Good 2022 High School Students](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Project:-2022-DDI-x-BG-Workshop)

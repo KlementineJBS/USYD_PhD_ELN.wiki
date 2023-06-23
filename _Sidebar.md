@@ -20,8 +20,8 @@
 
 # Breaking Good 
 
-[[SSP Class - Sem 2, 2022]]
+[[USyd Undergrads 2022]]
 
-[[Breaking Good 2023]]
+[[DDI High school workshops 2023]]
 
 [[Breaking Good x OSTB]]

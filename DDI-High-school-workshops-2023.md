@@ -15,4 +15,4 @@ A total of 174 students from two schools, Hurlstone Agricultural High School and
 
 # More information 
 
-[[https://github.com/KlementineJBS/USYD_PhD_ELN/wiki/Organisation-of-the-workshops]]
+[Organisation of the workshops](https://github.com/KlementineJBS/USYD_PhD_ELN/wiki/Organisation-of-the-workshops)

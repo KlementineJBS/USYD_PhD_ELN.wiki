@@ -24,4 +24,6 @@
 
 [[DDI High school workshops 2023]]
 
+[[USyd Undergrads 2023]]
+
 [[Breaking Good x OSTB]]

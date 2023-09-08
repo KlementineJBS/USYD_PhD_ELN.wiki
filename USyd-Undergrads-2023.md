@@ -2,7 +2,7 @@ A series of bromoketone precursors have been synthesised for undergraduate stude
 
 <img width="726" alt="image" src="https://github.com/KlementineJBS/USYD_PhD_ELN/assets/78768991/66259807-0c1c-463b-904b-3df0f857947e">
 
-All bromoketones were made from the corresponding ketones using the same bromination protocol involving NBS and tosic acid. The ketones required for KBS38, KBS40 and KBS42 were commercially available, while those required for KBS39 and KBS41 were synthesised. 
+All bromoketones were made from the corresponding ketones using the same bromination protocol involving NBS and tosic acid. The ketones required for KBS38, KBS40 and KBS42 were commercially available, while those required for KBS39 and KBS41 were synthesised. Click a link below to find more details on synthetic procedures.
 
 [[Bromination of ketones]]
 

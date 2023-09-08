@@ -6,6 +6,6 @@ All bromoketones were made from the corresponding ketones using the same bromina
 
 [[Bromination of ketones]]
 
-[[Synthesis of KBS37]]
+[[Synthesis of KBS37 (precursor for KBS39)]]
 
-[[Synthesis of KBS39]]
+[[Synthesis of KBS39 (precursor for KBS41)]]

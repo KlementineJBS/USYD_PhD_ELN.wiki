@@ -1,12 +1,11 @@
-| Compound code | Name | Amount needed | Amount synthesised |
-| - | - | - | - |
-| 7a | 6-bromopyridine | 3 | 4.8 g |
-| 7b | 5-bromopyridine | 3 | 1.88 g |
-| 7c | 4-chloropyridine | 3 | 320 mg |
-| 7d | quinoline | 3 | 41 mg |
-| 7e | phenylpyridine | 3 | - |
-| 7f | 3-nitro | 3 | commercially available |
-| 7g | 4-nitro | 3 | commercially available |
-| 7h | 2-nitro | 4 | commercially available |
+A series of bromoketone precursors have been synthesised for undergraduate students to use in their lab classes. 
+
+<img width="726" alt="image" src="https://github.com/KlementineJBS/USYD_PhD_ELN/assets/78768991/66259807-0c1c-463b-904b-3df0f857947e">
+
+All bromoketones were made from the corresponding ketones using the same bromination protocol involving NBS and tosic acid. The ketones required for KBS38, KBS40 and KBS42 were commercially available, while those required for KBS39 and KBS41 were synthesised. 
 
 [[Bromination of ketones]]
+
+[[Synthesis of KBS37]]
+
+[[Synthesis of KBS39]]

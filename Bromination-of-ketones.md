@@ -13,9 +13,9 @@ The protocol used is linked at the start of each attempt listed.
 
 ## KBS39 (2-bromo-1-(quinolin-2-yl)ethan-1-one)
 
-[KBS39-1]((https://github.com/KlementineJBS/USYD_PhD_ELN/issues/119) - 32%
+[KBS39-1](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/119) - 32%
 
-[KBS39-2]((https://github.com/KlementineJBS/USYD_PhD_ELN/issues/128) - 35%
+[KBS39-2](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/128) - 35%
 
 
 ## KBS40 (2-bromo-1-(5-bromopyridin-2-yl)ethan-1-one)
@@ -29,9 +29,19 @@ The protocol used is linked at the start of each attempt listed.
 
 ## KBS41 (2-bromo-1-(5-phenylpyridin-2-yl)ethan-1-one)
 
+[KBS41-1](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/124) - 72%
+
+[KBS41-2](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/132) - 77%
 
 ## KBS42 (2-bromo-1-(4-chloropyridin-2-yl)ethan-1-one)
 
+[KBS42-1](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/123) - 71%
+
+[KBS42-2](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/127) - product not recovered
+
+[KBS42-3](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/134) - tbd
+
+[KBS42-4](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/135) - 77%
 
 ## Notes 
 

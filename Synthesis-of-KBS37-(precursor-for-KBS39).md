@@ -8,6 +8,19 @@
 
 [KBS34-2](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/121) - 55%
 
+### Characterisation 
+
+**1H NMR** (300 MHz, Chloroform-d) δ 8.14 – 8.05 (m, 1H), 8.00 (d, J = 8.5 Hz, 1H), 7.90 (dd, J = 8.6, 1.6 Hz, 1H), 7.62 – 7.46 (m, 2H), 7.35 (ddd, J = 8.3, 7.0, 1.3 Hz, 1H), 4.33 (qd, J = 7.1, 1.4 Hz, 2H), 1.25 (td, J = 7.2, 1.4 Hz, 3H).
+
+**13C NMR** (75 MHz, CDCl3) δ 164.93, 147.78, 147.11, 136.86, 130.24, 129.83, 128.83, 128.13, 127.17, 120.57, 77.63, 77.20, 76.77, 61.78, 14.02.
+
+[KBS35 proton and carbon 300 MHz.pdf](https://github.com/KlementineJBS/USYD_PhD_ELN/files/12797297/KBS35.proton.and.carbon.300.MHz.pdf)
+[KBS35-3_1.zip](https://github.com/KlementineJBS/USYD_PhD_ELN/files/12797299/KBS35-3_1.zip)
+[KBS35-3_10.zip](https://github.com/KlementineJBS/USYD_PhD_ELN/files/12797300/KBS35-3_10.zip)
+
+**LRMS (ESI+)** *m/z* 188.16 [M+H]+, 210.12 [M+Na]+
+
+
 ## KBS35 - Formation of propanoate intermediate
 
 [KBS35-1](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/113) - 27%

@@ -1,4 +1,7 @@
 
+![Reaction scheme for KBS37 (GitHub)](https://github.com/KlementineJBS/USYD_PhD_ELN/assets/78768991/5ae27a57-f669-4040-89d2-185f0f2c4b46)
+
+
 ## KBS34 - Synthesis of methyl quinoline-2-carboxylate
 
 [KBS34-1](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/112) - 82%

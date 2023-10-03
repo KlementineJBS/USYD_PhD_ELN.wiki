@@ -15,7 +15,9 @@
 **13C NMR** (75 MHz, CDCl3) δ 164.93, 147.78, 147.11, 136.86, 130.24, 129.83, 128.83, 128.13, 127.17, 120.57, 77.63, 77.20, 76.77, 61.78, 14.02.
 
 [KBS35 proton and carbon 300 MHz.pdf](https://github.com/KlementineJBS/USYD_PhD_ELN/files/12797297/KBS35.proton.and.carbon.300.MHz.pdf)
+
 [KBS35-3_1.zip](https://github.com/KlementineJBS/USYD_PhD_ELN/files/12797299/KBS35-3_1.zip)
+
 [KBS35-3_10.zip](https://github.com/KlementineJBS/USYD_PhD_ELN/files/12797300/KBS35-3_10.zip)
 
 **LRMS (ESI+)** *m/z* 188.16 [M+H]+, 210.12 [M+Na]+

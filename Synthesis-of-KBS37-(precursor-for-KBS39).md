@@ -39,6 +39,12 @@
 
 [KBS35-3_10.zip](https://github.com/KlementineJBS/USYD_PhD_ELN/files/12797300/KBS35-3_10.zip)
 
+**LRMS (ESI+)** *m/z*266.15 [M+Na]+, 242.05 [M-H]-, 507.20 [2M - 2H + Na]-.
+
+[KBS35-1.pdf](https://github.com/KlementineJBS/USYD_PhD_ELN/files/12023707/KBS35-1.pdf)
+
+[KBS35-1.d.zip](https://github.com/KlementineJBS/USYD_PhD_ELN/files/12023709/KBS35-1.d.zip)
+
 ## KBS37 - Synthesis of 2-acetyl-quinoline
 
 [KBS37-1](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/118) - 75%

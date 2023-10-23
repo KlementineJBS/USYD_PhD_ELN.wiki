@@ -32,10 +32,10 @@ high res pos ESI, found [M+Na]+, error = 0.93 ppm
 
 [KBS28-1](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/53) - 46% (CuSO4)
 
-[KBS28-2](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/55) - 67%, (CuSO4, heat, excess propargyl alcohol)
+[KBS28-2](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/55) - 67%, (CuSO4, heat, excess propargyl alcohol, ~40 hrs)
 
-[KBS28-3](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/60) - 53% (CuSO4)
+[KBS28-3](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/60) - 53% (CuSO4, ~24 hrs)
 
-[KBS28-4](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/147) - 81% (CuI)
+[KBS28-4](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/147) - 81% (CuI, 40 hrs)
 
-[KBS28-5](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/150) - 32% (CuI)
+[KBS28-5](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/150) - 32% (CuI, 22 hrs)

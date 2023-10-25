@@ -24,4 +24,8 @@ TBA
 
 # Attempts 
 
-[KBS29-1](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/57)
+[KBS29-1](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/57) - 75%, 
+
+[KBS29-2](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/63) - hard to purify/quantify. Used KBr to push reaction.
+
+[KBS29-3](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/148) - not yet started

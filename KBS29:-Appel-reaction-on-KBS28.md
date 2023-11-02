@@ -24,8 +24,8 @@ TBA
 
 # Attempts 
 
-[KBS29-1](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/57) - 75%, 
+[KBS29-1](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/57) - 75%, 1.7 equiv. of CBr4 and PPh3, stirred for 2 days - possibly worked up with SM still present
 
-[KBS29-2](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/63) - hard to purify/quantify. Used KBr to push reaction.
+[KBS29-2](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/63) - hard to purify/quantify. Left over a week and used KBr. 2.2 equiv. of CBr4 and PPh3, 0.5 equiv. of KBr. worked up with SM still present.
 
-[KBS29-3](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/148) - not yet started
+[KBS29-3](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/148) - 53%, PBr3, 3 hours 

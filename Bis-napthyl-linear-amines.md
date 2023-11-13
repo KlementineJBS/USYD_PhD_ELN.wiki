@@ -8,9 +8,9 @@
 
 [[KBS20: Boc protection of 1,8-diaminooctane]] - 100%
 
-[[KBS23: Azidation of 1-naphthylamine]] - 51%
+[[KBS23: Azidation of 1-naphthylamine]] - 73%
 
-[[KBS28: Click coupling of 1 azidonaphthyl and propargyl alcohol]] - 67%
+[[KBS28: Click coupling of 1 azidonaphthyl and propargyl alcohol]] - 90%
 
 [[KBS29: Appel reaction on KBS28]] - 75%
 

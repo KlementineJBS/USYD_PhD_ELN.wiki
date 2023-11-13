@@ -16,4 +16,4 @@
 
 [[KBS30: N alkylation on diaminohexane with KBS29]]
 
-
+[KBS43: Nosyl protection of 1,6-diaminohexane](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/157)

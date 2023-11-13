@@ -25,4 +25,4 @@
 
 [KBS23-4](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/59) - 73%
 
-[KBS23-5](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/146) - ongoing
+[KBS23-5](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/146) - 77&

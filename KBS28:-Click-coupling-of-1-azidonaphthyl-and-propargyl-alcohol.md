@@ -39,3 +39,7 @@ high res pos ESI, found [M+Na]+, error = 0.93 ppm
 [KBS28-4](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/147) - 81% (CuI, 40 hrs)
 
 [KBS28-5](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/150) - 32% (CuI, 22 hrs)
+
+[KBS28-6](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/151) - 73% (CuI, 6 days)
+
+[KBS28-7](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/153) - 89% (CuI)

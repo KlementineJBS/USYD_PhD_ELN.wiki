@@ -12,7 +12,7 @@
 
 [[KBS28: Click coupling of 1 azidonaphthyl and propargyl alcohol]] - 90%
 
-[[KBS29: Appel reaction on KBS28]] - 75%
+[KBS29: Appel reaction on KBS28](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/164) 
 
 [[KBS30: N alkylation on diaminohexane with KBS29]]
 

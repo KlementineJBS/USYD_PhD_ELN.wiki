@@ -4,10 +4,6 @@
 
 # Steps 
 
-[[KBS3: Boc protection of 1,6-diaminohexane]] - 71%
-
-[[KBS20: Boc protection of 1,8-diaminooctane]] - 100%
-
 [KBS23: Azidation of 1-naphthylamine](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/171) - 73%
 
 [KBS28: Click coupling of 1 azidonaphthyl and propargyl alcohol](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/170) - 89% 

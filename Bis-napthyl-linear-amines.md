@@ -14,6 +14,6 @@
 
 [KBS29: Appel reaction on KBS28](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/164) 
 
-[[KBS30: N alkylation on diaminohexane with KBS29]]
+[KBS30: N alkylation on diaminohexane with KBS29](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/166)
 
 [KBS43: Nosyl protection of 1,6-diaminohexane](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/157)

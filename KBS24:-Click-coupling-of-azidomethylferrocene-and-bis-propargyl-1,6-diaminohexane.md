@@ -42,3 +42,5 @@ HiRes ESI MeOH pos [M+Na]+ 0.2 ppm
 # Attempts 
 
 [KBS24-1](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/44) - 70%
+
+[KBS24-2](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/61) - 113 mg, 56%

@@ -39,4 +39,9 @@ Hi Res ESI OK [M+Na] found error = 1.19 ppm
 
 # Attempts
 
-[KBS22-1](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/29) - unpurified 
+[KBS22-1](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/29) - unpurified
+
+[KBS22-2](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/197) - incomplete reaction
+
+[KBS22-3](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/199) - 
+ 

@@ -6,34 +6,34 @@ The protocol used is linked at the start of each attempt listed.
 
 [KBS38-2](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/117) - HBr method, 67% conversion
 
-[KBS38-3](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/120) - 89% 
+[KBS38-3](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/120) - 89% NBS method
 
-[KBS38-3](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/125) - 95%
-
-
-## KBS39 (2-bromo-1-(quinolin-2-yl)ethan-1-one)
-
-[KBS39-1](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/119) - 32%
-
-[KBS39-2](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/128) - 35%
+[KBS38-3](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/125) - 95% NBS method
 
 
-## KBS40 (2-bromo-1-(5-bromopyridin-2-yl)ethan-1-one)
+## KBS39 (2-bromo-1-(quinolin-2-yl)ethan-1-one) - all NBS
 
-[KBS40-1](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/122) - 89%
+[KBS39-1](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/119) - 32% 
+[KBS39-2](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/128) - 35% 
+
+
+## KBS40 (2-bromo-1-(5-bromopyridin-2-yl)ethan-1-one) - all NBS
+
+[KBS40-1](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/122) - 89% 
 
 [KBS40-2](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/126) - 94%
 
 [KBS40-3](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/131) - 87%
 
 
-## KBS41 (2-bromo-1-(5-phenylpyridin-2-yl)ethan-1-one)
+## KBS41 (2-bromo-1-(5-phenylpyridin-2-yl)ethan-1-one) - all NBS
 
 [KBS41-1](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/124) - 72%
 
 [KBS41-2](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/132) - 77%
 
-## KBS42 (2-bromo-1-(4-chloropyridin-2-yl)ethan-1-one)
+
+## KBS42 (2-bromo-1-(4-chloropyridin-2-yl)ethan-1-one) - all NBS
 
 [KBS42-1](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/123) - 71%
 

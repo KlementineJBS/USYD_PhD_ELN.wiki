@@ -14,3 +14,14 @@ Previously, Breaking Good synthetic workshops have created drug candidates for t
 [Breaking Good 2021 Undergraduate University Students](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Project:-2021-SSP) 
 
 [Breaking Good 2022 High School Students](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Project:-2022-DDI-x-BG-Workshop)
+
+[USyd Undergrads 2022](https://github.com/KlementineJBS/USYD_PhD_ELN/wiki/USyd-Undergrads-2022)
+
+[DDI High school workshops 2023](https://github.com/KlementineJBS/USYD_PhD_ELN/wiki/DDI-High-school-workshops-2023)
+
+[USyd Undergrads 2023](https://github.com/KlementineJBS/USYD_PhD_ELN/wiki/USyd-Undergrads-2023)
+
+[DDI High school workshops 2024](https://github.com/KlementineJBS/USYD_PhD_ELN/wiki/DDI-High-school-workshops-2024)
+
+[USyd Undergrads 2024](https://github.com/KlementineJBS/USYD_PhD_ELN/wiki/USyd-Undergrads-2024)
+

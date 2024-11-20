@@ -10,19 +10,19 @@ Master page can be found [here](https://github.com/KlementineJBS/USYD_PhD_ELN/is
 | U of York Aug 2024 | 738 - 772 inclusive | 
 | UCL Sep 2024  | 432_02, 605 |
 
-| Identifier | Link | Batch screened | Notes |
-| - | - | - | - | 
-| 1 | #210 | USyd June 2024 | invalid due to incorrect wavelength | 
-| 2 | #212 | USyd June 2024 | invalid due to incorrect wavelength |
-| 3 | #216 | USyd June 2024 + U of York August 2024 |
-| 4 | #220 | USyd June 2024 + U of York August 2024 |   
-| 5 | #224 | USyd June 2024 + U of York August 2024 + UCL 432_02, 605|  
-| 6 | #227 | U of York August 2024 + UCL Sep 2024 |  
-| 7 | #230 | U of York August 2024 + UCL Sep 2024 | 
+| Identifier | Batch screened | Notes |
+| - | - | - | 
+| 1 | USyd June 2024 | invalid due to incorrect wavelength | 
+| 2 | USyd June 2024 | invalid due to incorrect wavelength |
+| 3 | USyd June 2024 + U of York August 2024 |
+| 4 | USyd June 2024 + U of York August 2024 |   
+| 5 | USyd June 2024 + U of York August 2024 + UCL 432_02, 605|  
+| 6 | U of York August 2024 + UCL Sep 2024 |  
+| 7 | U of York August 2024 + UCL Sep 2024 | 
 
 ## Results 
 
-Raw data can be found on each experiment's page. 
+Raw data can be found on each experiment's page (find links on the master page). 
 
 USyd, Uni of York, UCL: [High-low results Aug - Oct 2024 (1).xlsx](https://github.com/user-attachments/files/17812907/High-low.results.Aug.-.Oct.2024.1.xlsx)
 

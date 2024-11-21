@@ -10,10 +10,12 @@ We are also interested in using resazurin dye to create a colorimetric screening
 
 # Protocol
 
-_Some minor changes have been made to this _
+_Some minor changes have been made to this protocol_
+
 [Bacterial screening protocol.docx](https://github.com/user-attachments/files/17847564/Bacterial.screening.protocol.docx)
 
 [Protocol - in vitro actinomycetes testing.xlsx](https://github.com/user-attachments/files/17847565/Protocol.-.in.vitro.actinomycetes.testing.xlsx)
 
 # Attempts
 
+See master page [here](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/260)

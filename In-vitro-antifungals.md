@@ -39,7 +39,9 @@ Raw data can be found on each experiment's page.
 ### mm55
 
 USyd: [MIC and IC50 results Aug - Oct 2024.xlsx](https://github.com/user-attachments/files/17812915/MIC.and.IC50.results.Aug.-.Oct.2024.xlsx)
-Uni of York, UCL: [Uni of York MIC and IC50 (Oct 2024).xlsx](https://github.com/user-attachments/files/17812923/Uni.of.York.MIC.and.IC50.Oct.2024.xlsx) - *still in progress*
+
+Uni of York, UCL: [Uni of York MIC and IC50 (Nov 2024).xlsx](https://github.com/user-attachments/files/17921767/Uni.of.York.MIC.and.IC50.Nov.2024.xlsx)
+
 
 ### Other strains
 

@@ -13,6 +13,18 @@ A total of 174 students from two schools, Hurlstone Agricultural High School and
 
 [2023_BG_10C](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/103)
 
+## LRMS
+
+[2023_BG_4C_1.pdf](https://github.com/user-attachments/files/18667171/2023_BG_4C_1.pdf)
+
+[2023_BG_8C.pdf](https://github.com/user-attachments/files/18667173/2023_BG_8C.pdf)
+
+[2023_BG_13C.pdf](https://github.com/user-attachments/files/18667174/2023_BG_13C.pdf)
+
+[2023_BG_15C.pdf](https://github.com/user-attachments/files/18667175/2023_BG_15C.pdf)
+
+[2023_BG_1C.pdf](https://github.com/user-attachments/files/18667176/2023_BG_1C.pdf)
+
 # More information 
 
 [Organisation of the workshops](https://github.com/KlementineJBS/USYD_PhD_ELN/wiki/Organisation-of-the-workshops)

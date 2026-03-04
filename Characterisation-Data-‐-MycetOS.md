@@ -53,12 +53,13 @@
 
 | MYOS code | Processed NMR data | Other characterisation |
 | - | - | - |
-| 432 | 
-| 792 |
-| 793 |
-| 794 |
-| 795 |
-| 796 |
-| 797 |
-| 798 |
-| 799 | 
+| 432 | [MYOS432 (KBS33-1) H and C NMR 400 MHz.pdf](https://github.com/user-attachments/files/25740277/MYOS432.KBS33-1.H.and.C.NMR.400.MHz.pdf)
+| 792 |[MYOS792 (KBS58) H and C NMR + 2D 400 MHz.pdf](https://github.com/user-attachments/files/25740279/MYOS792.KBS58.H.and.C.NMR.%2B.2D.400.MHz.pdf)
+| 793 |[MYOS793 (KBS61) H C and F NMR 500 MHz.pdf](https://github.com/user-attachments/files/25740280/MYOS793.KBS61.H.C.and.F.NMR.500.MHz.pdf)
+| 794 |[MYOS794 (KBS64) H C and F NMR 500 MHz.pdf](https://github.com/user-attachments/files/25740288/MYOS794.KBS64.H.C.and.F.NMR.500.MHz.pdf)
+| 795 |[MYOS795 (KBS67) H C and F NMR + 2D 500 MHz.pdf](https://github.com/user-attachments/files/25740290/MYOS795.KBS67.H.C.and.F.NMR.%2B.2D.500.MHz.pdf)
+| 796 |[MYOS796 (KBS70) H and C NMR + 2D 500 MHz.pdf](https://github.com/user-attachments/files/25740291/MYOS796.KBS70.H.and.C.NMR.%2B.2D.500.MHz.pdf)
+| 797 |[MYOS797 (KBS73) H and C NMR + 2D 500 MHz.pdf](https://github.com/user-attachments/files/25740292/MYOS797.KBS73.H.and.C.NMR.%2B.2D.500.MHz.pdf)
+| 798 |[MYOS798 (KBS76) H and C NMR 500 MHz.pdf](https://github.com/user-attachments/files/25740293/MYOS798.KBS76.H.and.C.NMR.500.MHz.pdf)
+| 799 |[MYOS799 (KBS56) H and C NMR + 2D 400 MHz.pdf](https://github.com/user-attachments/files/25740294/MYOS799.KBS56.H.and.C.NMR.%2B.2D.400.MHz.pdf)
+

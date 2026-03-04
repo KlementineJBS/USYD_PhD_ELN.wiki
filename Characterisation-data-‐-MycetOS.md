@@ -1,3 +1,22 @@
+## Raw NMR data
+
+(Includes .pdf copies)
+
+[Undergraduates.zip](https://github.com/user-attachments/files/25743224/Undergraduates.zip)
+
+[High school workshops.zip](https://github.com/user-attachments/files/25743156/High.school.workshops.zip)
+
+[KBS compounds excluding 2D.zip](https://github.com/user-attachments/files/25743301/KBS.compounds.excluding.2D.zip)
+
+[MYOS792 (KBS58) H and C NMR + 2D 400 MHz.zip](https://github.com/user-attachments/files/25743308/MYOS792.KBS58.H.and.C.NMR.%2B.2D.400.MHz.zip)
+
+[MYOS795 (KBS67) H C and F NMR + 2D 500 MHz.zip](https://github.com/user-attachments/files/25743310/MYOS795.KBS67.H.C.and.F.NMR.%2B.2D.500.MHz.zip)
+
+[MYOS797 (KBS73) H and C NMR + 2D 500 MHz.zip](https://github.com/user-attachments/files/25743315/MYOS797.KBS73.H.and.C.NMR.%2B.2D.500.MHz.zip)
+
+[MYOS799 (KBS56) H and C NMR + 2D 400 MHz.zip](https://github.com/user-attachments/files/25743317/MYOS799.KBS56.H.and.C.NMR.%2B.2D.400.MHz.zip)
+
+
 ## Compounds made in undergraduate lab program
 
 | MYOS code | Processed NMR data | 

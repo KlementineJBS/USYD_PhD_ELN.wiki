@@ -29,24 +29,25 @@
 
 | MYOS code | Processed NMR data | Other characterisation |
 | - | - | - |
-| 533 | 
-| 534 |
-| 535 |
-| 536 |
-| 537 |
-| 538 |
+| 533 | |[2023_BG_2C IR.pdf](https://github.com/user-attachments/files/25740410/2023_BG_2C.IR.pdf)
+| 534 | | [2023_BG_3C IR.pdf](https://github.com/user-attachments/files/25740412/2023_BG_3C.IR.pdf)
+| 535 | | 
+| 536 | |[2023_BG_8C. IR.pdf](https://github.com/user-attachments/files/25740419/2023_BG_8C.IR.pdf)
+| 537 | |[2023_BG_9C IR.pdf](https://github.com/user-attachments/files/25740414/2023_BG_9C.IR.pdf)
+| 538 | |[2023_BG_10C IR.pdf](https://github.com/user-attachments/files/25740415/2023_BG_10C.IR.pdf)
 | 539 |
-| 540 |
+| 540 | |[2023_BG_13C IR.pdf](https://github.com/user-attachments/files/25740416/2023_BG_13C.IR.pdf)
 | 541 |
 | 542 |
 | 543 |
-| 726 |
-| 727 |
-| 728 |
-| 729 |
-| 730 |
-| 731 |
-| 733 |
+| 726 | | [2024_BG_1C IR.pdf](https://github.com/user-attachments/files/25740366/2024_BG_1C.IR.pdf)
+| 727 | |[2024_BG_2C IR.pdf](https://github.com/user-attachments/files/25740368/2024_BG_2C.IR.pdf)
+| 728 | |[2024_BG_3C IR.pdf](https://github.com/user-attachments/files/25740369/2024_BG_3C.IR.pdf)
+| 729 | |[2024_BG_4C IR.pdf](https://github.com/user-attachments/files/25740370/2024_BG_4C.IR.pdf)
+| 730 | |[2024_BG_5C IR.pdf](https://github.com/user-attachments/files/25740371/2024_BG_5C.IR.pdf)
+| 731 | |[2024_BG_6C IR.pdf](https://github.com/user-attachments/files/25740372/2024_BG_6C.IR.pdf)
+| 733 | |[2024_BG_8C IR.pdf](https://github.com/user-attachments/files/25740373/2024_BG_8C.IR.pdf)
+
 
 
 ## Compounds made by K. Burrell-Sander 

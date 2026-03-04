@@ -1,6 +1,6 @@
 ## Compounds made in undergraduate lab program
 
-| MYOS code | Processed NMR data | Other characterisation |
+| MYOS code | Processed NMR data | 
 | - | - | - |
 | 420 |[MYOS420 (2022_SSP_8A) H and C NMR 400 MHz.pdf](https://github.com/user-attachments/files/25297157/MYOS420.2022_SSP_8A.H.and.C.NMR.400.MHz.pdf) | 
 | 421 |[MYOS421 (2022_BG_8B) H and C NMR 400 MHz.pdf](https://github.com/user-attachments/files/25297181/MYOS421.2022_BG_8B.H.and.C.NMR.400.MHz.pdf)
@@ -17,12 +17,12 @@
 | 617 |[MYOS617 (2023_SSP_8C) H and C NMR 500 MHz.pdf](https://github.com/user-attachments/files/25739897/MYOS617.2023_SSP_8C.H.and.C.NMR.500.MHz.pdf)
 | 618 |[MYOS618 (2023_SSP_8D) H and C NMR 400 MHz.pdf](https://github.com/user-attachments/files/25739898/MYOS618.2023_SSP_8D.H.and.C.NMR.400.MHz.pdf)
 | 619 |[MYOS619 (2023_SSP_8E) H and C NMR 500 MHz.pdf](https://github.com/user-attachments/files/25739899/MYOS619.2023_SSP_8E.H.and.C.NMR.500.MHz.pdf)
-| 773 |
-| 774 | 
-| 775 |
-| 776 |
-| 777 |
-| 779 |
+| 773 |[MYOS773 (2024_SSP_8A) H and C NMR 400 MHz.pdf](https://github.com/user-attachments/files/25740755/MYOS773.2024_SSP_8A.H.and.C.NMR.400.MHz.pdf)
+| 774 | [MYOS774 (2024_SSP_8B) H and C NMR 400 MHz.pdf](https://github.com/user-attachments/files/25740756/MYOS774.2024_SSP_8B.H.and.C.NMR.400.MHz.pdf)
+| 775 |[MYOS775 (2024_SSP_8C) H and C NMR + 2D.pdf](https://github.com/user-attachments/files/25740757/MYOS775.2024_SSP_8C.H.and.C.NMR.%2B.2D.pdf)
+| 776 |[MYOS776 (2024_SSP_8D) H and C NMR + 2D 400 MHz.pdf](https://github.com/user-attachments/files/25740758/MYOS776.2024_SSP_8D.H.and.C.NMR.%2B.2D.400.MHz.pdf)
+| 777 |[MYOS777 (2024_SSP_8E) H and C NMR 400 MHz.pdf](https://github.com/user-attachments/files/25740759/MYOS777.2024_SSP_8E.H.and.C.NMR.400.MHz.pdf)
+| 779 |[MYOS779 (2024_SSP_8G) H and C NMR 400 MHz.pdf](https://github.com/user-attachments/files/25740761/MYOS779.2024_SSP_8G.H.and.C.NMR.400.MHz.pdf)
 
 
 ## Compounds made in high school workshops 

@@ -6,13 +6,25 @@
 | 420 |[MYOS420 (2022_SSP_8A) H and C NMR 400 MHz.pdf](https://github.com/user-attachments/files/25297157/MYOS420.2022_SSP_8A.H.and.C.NMR.400.MHz.pdf) | 
 | 421 |[MYOS421 (2022_BG_8B) H and C NMR 400 MHz.pdf](https://github.com/user-attachments/files/25297181/MYOS421.2022_BG_8B.H.and.C.NMR.400.MHz.pdf)
 | 422 |[MYOS422 (2022_BG_8C) H and C NMR 500 MHz.pdf](https://github.com/user-attachments/files/25297187/MYOS422.2022_BG_8C.H.and.C.NMR.500.MHz.pdf)
-| 423 |
-| 424 | 
-| 425 | 
-| 426 |
-| 427 |
-| 428 | 
-| 429 |
+| 423 |[MYOS423 (2022_SSP_8D) H NMR 300 MHZ.pdf](https://github.com/user-attachments/files/25739667/MYOS423.2022_SSP_8D.H.NMR.300.MHZ.pdf)
+| 424 | [MYOS424 (2022_SSP_8E) H and C NMR 400 MHz.pdf](https://github.com/user-attachments/files/25739608/MYOS424.2022_SSP_8E.H.and.C.NMR.400.MHz.pdf)
+| 425 | [MYOS425 (2022_SSP_8F) H and C NMR 500 MHz.pdf](https://github.com/user-attachments/files/25739610/MYOS425.2022_SSP_8F.H.and.C.NMR.500.MHz.pdf)
+| 426 |[MYOS426 (2022_SSP_8G) H and C NMR 500 MHz.pdf](https://github.com/user-attachments/files/25739611/MYOS426.2022_SSP_8G.H.and.C.NMR.500.MHz.pdf)
+| 427 |[MYOS427 (2022_SSP_8H) H and C NMR MHz.pdf](https://github.com/user-attachments/files/25739613/MYOS427.2022_SSP_8H.H.and.C.NMR.MHz.pdf)
+| 428 | [MYOS428 (2022_SSP_8I) H and C NMR 500 MHz.pdf](https://github.com/user-attachments/files/25739615/MYOS428.2022_SSP_8I.H.and.C.NMR.500.MHz.pdf)
+| 429 |[MYOS429 (2022_SSP_8J) H and C NMR.pdf](https://github.com/user-attachments/files/25739638/MYOS429.2022_SSP_8J.H.and.C.NMR.pdf)
+| 615 |
+| 616 |
+| 617 |
+| 618 |
+| 619 |
+| 773 |
+| 774 | 
+| 775 |
+| 776 |
+| 777 |
+| 779 |
+
 
 
 ## Compounds made in high school workshops 
@@ -20,9 +32,35 @@
 | MYOS code | Processed NMR data | Other characterisation |
 | - | - | - |
 | 533 | 
+| 534 |
+| 535 |
+| 536 |
+| 537 |
+| 538 |
+| 539 |
+| 540 |
+| 541 |
+| 542 |
+| 543 |
+| 726 |
+| 727 |
+| 728 |
+| 729 |
+| 730 |
+| 731 |
+| 733 |
+
 
 ## Compounds made by K. Burrell-Sander 
 
 | MYOS code | Processed NMR data | Other characterisation |
 | - | - | - |
 | 432 | 
+| 792 |
+| 793 |
+| 794 |
+| 795 |
+| 796 |
+| 797 |
+| 798 |
+| 799 | 

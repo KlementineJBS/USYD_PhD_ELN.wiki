@@ -40,14 +40,13 @@
 | 541 |[MYOS541 (2023_BG_14C) H and C NMR 400 MHz.pdf](https://github.com/user-attachments/files/25742967/MYOS541.2023_BG_14C.H.and.C.NMR.400.MHz.pdf)
 | 542 |[MYOS542 (2023_BG_15C) H and C NMR.pdf](https://github.com/user-attachments/files/25742968/MYOS542.2023_BG_15C.H.and.C.NMR.pdf)
 | 543 |[MYOS543 (2023_BG_16C) H C and F NMR 500 MHz.pdf](https://github.com/user-attachments/files/25742969/MYOS543.2023_BG_16C.H.C.and.F.NMR.500.MHz.pdf)
-| 726 | | [2024_BG_1C IR.pdf](https://github.com/user-attachments/files/25740366/2024_BG_1C.IR.pdf)
-| 727 | |[2024_BG_2C IR.pdf](https://github.com/user-attachments/files/25740368/2024_BG_2C.IR.pdf)
-| 728 | |[2024_BG_3C IR.pdf](https://github.com/user-attachments/files/25740369/2024_BG_3C.IR.pdf)
-| 729 | |[2024_BG_4C IR.pdf](https://github.com/user-attachments/files/25740370/2024_BG_4C.IR.pdf)
-| 730 | |[2024_BG_5C IR.pdf](https://github.com/user-attachments/files/25740371/2024_BG_5C.IR.pdf)
-| 731 | |[2024_BG_6C IR.pdf](https://github.com/user-attachments/files/25740372/2024_BG_6C.IR.pdf)
-| 733 | |[2024_BG_8C IR.pdf](https://github.com/user-attachments/files/25740373/2024_BG_8C.IR.pdf)
-
+| 726 | [MYOS726 (2024_BG_1C) H and C NMR.pdf](https://github.com/user-attachments/files/25743085/MYOS726.2024_BG_1C.H.and.C.NMR.pdf)| [2024_BG_1C IR.pdf](https://github.com/user-attachments/files/25740366/2024_BG_1C.IR.pdf)
+| 727 |[MYOS727 (2024_BG_2C) H and C NMR.pdf](https://github.com/user-attachments/files/25743086/MYOS727.2024_BG_2C.H.and.C.NMR.pdf) |[2024_BG_2C IR.pdf](https://github.com/user-attachments/files/25740368/2024_BG_2C.IR.pdf)
+| 728 |[MYOS728 (2024_BG_3C) H and C NMR.pdf](https://github.com/user-attachments/files/25743087/MYOS728.2024_BG_3C.H.and.C.NMR.pdf) |[2024_BG_3C IR.pdf](https://github.com/user-attachments/files/25740369/2024_BG_3C.IR.pdf)
+| 729 | [MYOS729 (2024_BG_4C) H and C NMR.pdf](https://github.com/user-attachments/files/25743088/MYOS729.2024_BG_4C.H.and.C.NMR.pdf)|[2024_BG_4C IR.pdf](https://github.com/user-attachments/files/25740370/2024_BG_4C.IR.pdf)
+| 730 | [MYOS730 (2024_BG_5C) H and C NMR.pdf](https://github.com/user-attachments/files/25743089/MYOS730.2024_BG_5C.H.and.C.NMR.pdf)|[2024_BG_5C IR.pdf](https://github.com/user-attachments/files/25740371/2024_BG_5C.IR.pdf)
+| 731 |[MYOS731 (2024_BG_6C) H and C NMR.pdf](https://github.com/user-attachments/files/25743091/MYOS731.2024_BG_6C.H.and.C.NMR.pdf) |[2024_BG_6C IR.pdf](https://github.com/user-attachments/files/25740372/2024_BG_6C.IR.pdf)
+| 733 | [MYOS733 (2024_BG_8C) H and C NMR.pdf](https://github.com/user-attachments/files/25743092/MYOS733.2024_BG_8C.H.and.C.NMR.pdf)|[2024_BG_8C IR.pdf](https://github.com/user-attachments/files/25740373/2024_BG_8C.IR.pdf) |
 
 ## Compounds made by K. Burrell-Sander 
 

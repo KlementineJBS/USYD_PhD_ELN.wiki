@@ -1,3 +1,5 @@
+## Compounds made in undergraduate lab program
+
 | MYOS code | Processed NMR data | Other characterisation |
 | - | - | - |
 | 176 | 
@@ -11,3 +13,16 @@
 | 427 |
 | 428 | 
 | 429 |
+
+
+## Compounds made in high school workshops 
+
+| MYOS code | Processed NMR data | Other characterisation |
+| - | - | - |
+| 533 | 
+
+## Compounds made by K. Burrell-Sander 
+
+| MYOS code | Processed NMR data | Other characterisation |
+| - | - | - |
+| 432 | 

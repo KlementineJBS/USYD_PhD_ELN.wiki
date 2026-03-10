@@ -17,11 +17,11 @@
 | Code | Scaffold | Step | NMR | Other | 
 | - | - | - | - | - |
 | KBS43 | 1,6-diaminohexane | Nosyl protected | 
-| KBS | 1,6-diaminohexane | Mitsunobu product |
-| KBS | 1,6-diaminohexane | FINAL COMPOUND |
-| KBS4 | 1,8-diaminohexane | Nosyl protected | 
-| KBS | 1,8-diaminohexane | Mitsunobu product |
-| KBS | 1,8-diaminohexane | FINAL COMPOUND |
+| KBS48 | 1,6-diaminohexane | Mitsunobu product |
+| KBS53 | 1,6-diaminohexane | FINAL COMPOUND |
+| KBS45 | 1,8-diaminohexane | Nosyl protected | 
+| KBS49 | 1,8-diaminohexane | Mitsunobu product |
+| KBS44 | 1,8-diaminohexane | FINAL COMPOUND |
 | KBS50 | Triamine | Nosyl protected | 
 | KBS51 | Triamine | Mitsunobu product |
 | KBS52 | Triamine | FINAL COMPOUND |

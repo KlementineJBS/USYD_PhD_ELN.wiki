@@ -1,5 +1,7 @@
 ## Click-coupling method (ferrocene and adamantane pendants)
 
+[NMR data - Click coupled cyclam and open cyclam.zip](https://github.com/user-attachments/files/25914457/NMR.data.-.Click.coupled.cyclam.and.open.cyclam.zip)
+
 | Code | Scaffold | Pendant | Protected? | NMR | Other | 
 | - | - | - | - | - | - |
 | KBS12 | Cyclam | Adamantane | Boc protected |[KBS12-2 H and C NMR + 2D.pdf](https://github.com/user-attachments/files/25914432/KBS12-2.H.and.C.NMR.%2B.2D.pdf) | |

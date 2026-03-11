@@ -4,11 +4,11 @@
 
 [[Open Source Mycetoma and Breaking Good]]
 
-# Cyclam-based target compounds
+# OSTB
 
-[[Bis-adamantane cyclam]]
+[[Click‐coupled cyclam and open cyclam]]
 
-[[Bis-methylferrocene cyclam]]
+[[Mitsunobu linear amines]]
 
 # Linear amine compounds 
 

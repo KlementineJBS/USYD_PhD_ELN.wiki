@@ -10,14 +10,6 @@
 
 [[Mitsunobu linear amines]]
 
-# Linear amine compounds 
-
-[[Bis-adamantane diaminohexane]]
-
-[[Bis-methylferrocene diaminohexane]]
-
-[[Bis-napthyl linear amines]]
-
 # Breaking Good 
 
 [[USyd Undergrads 2022]]

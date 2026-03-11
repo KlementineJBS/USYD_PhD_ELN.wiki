@@ -16,8 +16,11 @@
 ### Combined NMR files 
 
 [KBS12 and KBS13 H NMR.pdf](https://github.com/user-attachments/files/25914380/KBS12.and.KBS13.H.NMR.pdf)
+
 [KBS18 and KBS19 H NMR.pdf](https://github.com/user-attachments/files/25914382/KBS18.and.KBS19.H.NMR.pdf)
+
 [KBS22 and KBS26 H NMR.pdf](https://github.com/user-attachments/files/25914386/KBS22.and.KBS26.H.NMR.pdf)
+
 [KBS24 and KBS27 H NMR.pdf](https://github.com/user-attachments/files/25914388/KBS24.and.KBS27.H.NMR.pdf)
 
 

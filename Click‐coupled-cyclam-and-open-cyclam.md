@@ -29,7 +29,6 @@ Four of the target molecules were made using a click-coupling approach analogous
 
 ![S5-4 azidomethylferrocene synthetic route with DBU](https://github.com/user-attachments/assets/f1277d4f-61eb-40aa-98e4-cc12649a7e30)
 
-
 [[KBS14: Methyl esterification of ferrocenecarboxylic acid]] 
 
 [[KBS15: Reduction to ferrocenylmethanol]] 
@@ -38,8 +37,6 @@ Four of the target molecules were made using a click-coupling approach analogous
 
 
 ## Click-couplings
-
-
 
 [[KBS12: Azidoadamantane and bis-proparygl cyclam click-coupling]] 
 
@@ -51,12 +48,12 @@ Four of the target molecules were made using a click-coupling approach analogous
 [[KBS24: Click coupling of azidomethylferrocene and bis-propargyl 1,6-diaminohexane]]
 
 
-
-
-
 ## Deprotections 
 
 [[KBS13: Bis-adamantane cyclam deprotection]] 
+
 [[KBS19: Deprotection of bis methylferrocene cyclam]] 
+
 [[KBS26: Deprotection of bis-adamantyl 1,6-diaminohexane]]
-[[KBS27: Deprotection of bis-methylferrocene-1,6-diaminohexane]] - unpurified
+
+[[KBS27: Deprotection of bis-methylferrocene-1,6-diaminohexane]] 
